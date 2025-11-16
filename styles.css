@@ -1,0 +1,108 @@
+.hero {
+  background-image:url(https://i.pinimg.com/736x/d3/d8/0d/d3d80d63b929893a5144b8c4c68a7717.jpg) ;
+  background-repeat: no-repeat;
+  background-size: cover;  
+  padding: 60px 20px;
+  align-items: center;
+  text-align: center;
+  overflow: hidden; /* يمنع الفيديو يطلع بره */
+}
+header h1{font-size:4.8rem;margin-bottom:15px;color:#ffffff;
+          text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);}
+header p{font-size:1.2rem;color:#ffffff;}
+.link{
+  display:inline-block;margin-top:20px;
+  background:transparent;color:#000000;
+  border:2px solid #918c85;
+  padding:10px 30px;border-radius:30px;
+  font-size:1.1rem;text-decoration:none;
+  transition:0.3s;font-weight:bold;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.link:hover{background:#2e3a2e;color:#e2ebe1;}
+.link a{
+  text-decoration:none;;
+  color:#5eff00ce;
+}
+.section .gallery {
+    background-color: #111;
+}
+ .quotes{
+      padding:40px 20px;
+      margin:50px auto;text-align:center;max-width:800px;
+}
+    .quotes p{margin-bottom:10px;font-size:1.1rem;color:#302727;}
+
+.gallery{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+      gap:20px;
+      padding:40px;
+      max-width:1100px;
+      margin:auto;
+}
+.gallery img{
+      width:100%;height:295px;object-fit:cover;
+      border-radius:4px;
+      border:3px solid #cdd8cace; /* الإطار الأبيض */
+      transform: scale(1.05);   
+      box-shadow: 0 8px 20px rgba(90, 69, 69, 0.4);
+      cursor: pointer; /* يغير شكل الماوس */ 
+}
+.gallery img:hover{
+      transform:scale(1.0);
+      box-shadow:0 0 15px rgba(3, 0, 170, 0.6);
+}
+.features {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 60px 20px;
+  background: #222;
+}
+
+.features .card {
+  background: #2a2a2a;
+  border: 2px solid #4CAF50; 
+  padding: 5px;
+  border-radius: 10px;
+  flex: 1;
+  text-align: center;
+}
+
+/* call to action */
+    .card {
+      background-color: #07ffc1;
+      border: 2px solid #d0e0d5;
+      border-radius: 10px;
+      padding: 20px;
+      text-align: center;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .card a{
+      text-decoration: none;
+      color: #e70606;
+    }
+.card:hover {
+      text-decoration: none;
+      transform: translateY(-10px);
+      box-shadow: 0px 4px 15px rgba(42, 66, 54, 0.3);
+      border-color: #faf5f5;
+}
+.cta h2 {
+  margin-bottom: 20px;
+}
+.card p {
+  font-size: 1.1rem;
+  color: #333;
+}
+
+    footer{
+      text-align:center;
+      padding:20px;
+      margin-top:30px;
+      background:#111;
+      color:#fcf5f5;
+      font-size:0.9rem;
+      border-top:2px solid #fff9f9;
+    }
